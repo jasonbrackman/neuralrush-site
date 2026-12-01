@@ -22,11 +22,9 @@ img.icon { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 0 24px 
   repeating-linear-gradient(90deg, rgba(25,246,255,.55) 0 1px, transparent 1px 36px),
   repeating-linear-gradient(0deg, rgba(25,246,255,.55) 0 1px, transparent 1px 22px); }
 .iconlink { position: absolute; left: 50%; bottom: 18px; margin-left: -48px; line-height: 0; }
-/* The App Store badge is Apple's artwork, unaltered; the neon lives on the frame around it, outside its clear space */
+/* The App Store badge is Apple's artwork, unaltered, with no frame (owner, 2026-11-30: a frame looked heavy) */
 .store { margin: 18px 0 26px; }
 .store-tag { margin: 0 0 10px; font-size: 13px; letter-spacing: .3em; color: var(--mag); text-shadow: 0 0 8px var(--mag); }
-.store-frame { display: inline-block; padding: 18px 22px; line-height: 0; border: 2px solid var(--cyan); border-radius: 14px;
-  background: rgba(10,0,20,.7); box-shadow: 0 0 14px rgba(25,246,255,.55), inset 0 0 14px rgba(255,43,214,.35);
-  transition: box-shadow .2s, border-color .2s; }
-.store-frame:hover, .store-frame:focus-visible { border-color: var(--mag); box-shadow: 0 0 22px rgba(255,43,214,.8), inset 0 0 14px rgba(25,246,255,.4); outline: none; }
+.store-frame { display: inline-block; line-height: 0; }
+.store-frame:focus-visible { outline: 2px solid var(--cyan); outline-offset: 6px; }
 img.badge { display: block; width: 180px; height: 60px; }
