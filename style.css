@@ -9,3 +9,24 @@ a { color: var(--yel); }
 nav a { margin-right: 18px; color: var(--cyan); text-decoration: none; }
 .dim { color: var(--dim); font-size: 15px; }
 img.icon { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 0 24px rgba(255,43,214,.5); }
+/* Hero: a synthwave sun over a perspective grid, the icon in front (links to the App Store) */
+.hero { position: relative; height: 210px; margin: 8px 0 4px; overflow: hidden; border-radius: 14px;
+  background: linear-gradient(#14002b 0%, #3a0050 55%, #0a0014 56%); }
+.sun { position: absolute; left: 50%; top: 22px; width: 170px; height: 170px; margin-left: -85px; border-radius: 50%;
+  background: linear-gradient(var(--yel) 0%, #ff8a3d 45%, var(--mag) 100%);
+  -webkit-mask: repeating-linear-gradient(#000 0 14px, transparent 14px 18px) 0 60px / 100% 100% no-repeat, linear-gradient(#000, #000) 0 0 / 100% 60px no-repeat;
+          mask: repeating-linear-gradient(#000 0 14px, transparent 14px 18px) 0 60px / 100% 100% no-repeat, linear-gradient(#000, #000) 0 0 / 100% 60px no-repeat;
+  box-shadow: 0 0 60px rgba(255,43,214,.6); }
+.grid { position: absolute; left: -50%; right: -50%; bottom: -10px; height: 92px; transform: perspective(160px) rotateX(55deg);
+  transform-origin: bottom; background:
+  repeating-linear-gradient(90deg, rgba(25,246,255,.55) 0 1px, transparent 1px 36px),
+  repeating-linear-gradient(0deg, rgba(25,246,255,.55) 0 1px, transparent 1px 22px); }
+.iconlink { position: absolute; left: 50%; bottom: 18px; margin-left: -48px; line-height: 0; }
+/* The App Store badge is Apple's artwork, unaltered; the neon lives on the frame around it, outside its clear space */
+.store { margin: 18px 0 26px; }
+.store-tag { margin: 0 0 10px; font-size: 13px; letter-spacing: .3em; color: var(--mag); text-shadow: 0 0 8px var(--mag); }
+.store-frame { display: inline-block; padding: 18px 22px; line-height: 0; border: 2px solid var(--cyan); border-radius: 14px;
+  background: rgba(10,0,20,.7); box-shadow: 0 0 14px rgba(25,246,255,.55), inset 0 0 14px rgba(255,43,214,.35);
+  transition: box-shadow .2s, border-color .2s; }
+.store-frame:hover, .store-frame:focus-visible { border-color: var(--mag); box-shadow: 0 0 22px rgba(255,43,214,.8), inset 0 0 14px rgba(25,246,255,.4); outline: none; }
+img.badge { display: block; width: 180px; height: 60px; }
